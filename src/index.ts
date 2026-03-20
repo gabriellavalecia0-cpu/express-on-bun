@@ -16,6 +16,10 @@ app.get('/', (req, res) => {
         <meta charset="utf-8"/>
         <title>Express + Bun ${process.versions.bun} on Vercel</title>
         <link rel="stylesheet" href="/style.css" />
+        <script type="module">
+          import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@2/+esm';
+          inject();
+        </script>
       </head>
       <body>
         <nav>
